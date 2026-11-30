@@ -70,7 +70,6 @@ from torch.nn.parallel import DistributedDataParallel as DDP
 from opacus import PrivacyEngine
 
 from tqdm import tqdm
-from torchmetrics import Accuracy, CalibrationError
 import random
 import numpy as np
 
